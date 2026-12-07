@@ -41,11 +41,11 @@ Les étudiants apprennent que le savon est un tensioactif anionique, comprennent
 
 📘 **Documents élèves**
 
-➡️ Fiche élève S11 (11a_fiche_eleve)
+➡️ [Fiche élève S11](11a_fiche_eleve.pdf)
 
-➡️ Trace écrite S11 (11b_trace_ecrite)
+➡️ [Trace écrite S11](11b_trace_ecrite.pdf)
 
-➡️ Évaluation formative S11 (11c_evaluation)
+➡️ [Évaluation formative S11](11c_evaluation.pdf)
 
 ---
 
